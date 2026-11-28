@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Verdict — the best real Black Friday deals, checked</title>
+<meta name="description" content="118 real Black Friday deals checked on 28 Nov 2026: every product, store, sale price and usual price named, with a deal score and cross-store comparisons.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <p class="kicker">Black Friday 2026 · checked 28 Nov 2026</p>
+  <h1>Friday Verdict</h1>
+  <p class="tagline">The best real Black Friday deals — every price checked against the store page or a named deals source. No invented prices, no fake discounts, no placeholders.</p>
+  <div class="stats" id="stats"></div>
+  <p class="checked" id="checked"></p>
+</header>
+
+<main>
+  <section class="heroes" aria-label="Biggest savings">
+    <h2>Biggest savings</h2>
+    <p class="section-note">The three deals that save the most cash. Every one was checked live on the store page.</p>
+    <div class="hero-grid" id="heroes"></div>
+  </section>
+
+  <section class="legend" aria-label="How to read a deal">
+    <h2>How to read a deal</h2>
+    <ul>
+      <li><span class="badge new-low">New low</span> — a source verified the lowest price yet for this product.</li>
+      <li><span class="badge strong">Strong deal</span> — a genuine big cut on the usual price.</li>
+      <li><span class="badge routine">Routine cut</span> — a small or common cut; buy it only if you were going to anyway.</li>
+      <li><span class="score">Score 0–100</span> — how good the deal is, from the percentage off, the cash saved and the new-low bonus. Higher is better.</li>
+    </ul>
+  </section>
+
+  <section class="compare" aria-label="Compare across stores">
+    <h2>Compare across stores</h2>
+    <p class="section-note" id="compare-count"></p>
+    <div class="cmp-grid" id="compare"></div>
+  </section>
+
+  <section class="controls" aria-label="Search and filter">
+    <div class="control-row">
+      <label>Search <input id="search" type="search" placeholder="Try “AirPods”, “OLED”, “vacuum”…"></label>
+      <label>Category <select id="cat"></select></label>
+      <label>Store <select id="store"></select></label>
+      <label>Minimum discount
+        <select id="minpct">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Verdict
+        <select id="verdict">
+          <option value="all">All verdicts</option>
+          <option value="new-low">New low only</option>
+          <option value="strong">Strong deals</option>
+          <option value="routine">Routine cuts</option>
+        </select>
+      </label>
+      <label class="check"><input id="newlows" type="checkbox"> New lows only</label>
+      <label>Sort by
+        <select id="sort">
+          <option value="best">Best deal (score)</option>
+          <option value="saving">Biggest saving</option>
+          <option value="pct">Biggest % off</option>
+          <option value="low">Lowest price</option>
+          <option value="high">Highest price</option>
+        </select>
+      </label>
+      <button class="btn clear" id="clear" type="button">Clear filters</button>
+    </div>
+    <p class="count" id="count"></p>
+  </section>
+
+  <section class="grid" id="grid" aria-label="Deals"></section>
+
+  <section class="detail" id="detail" aria-label="Deal details"></section>
+</main>
+
+<footer>
+  <h2>How these deals were checked</h2>
+  <p>Every deal on this page was found and its price read by the maker on 28 Nov 2026, at the store named on the card or in the deals source named on the card. A deal is listed only when a named source showed its product, store, sale price and usual price. The discount is (usual − sale) ÷ usual. The deal score is computed from the percentage off, the cash saved and a new-low bonus. Store links go to the product page where a source gave a direct link, otherwise to the store's search for that product. Prices can change or sell out; check the store page before you buy.</p>
+  <p>Friday Verdict v3 · static site, no tracking, no network requests. Built for the make.fun black-friday-deal-finder-01 bounty.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
